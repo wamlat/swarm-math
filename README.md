@@ -8,7 +8,7 @@ The draft proposes $R(k,k)<2.9947^k$ for all sufficiently large $k$. The verific
 
 ## Uniform Ramsey bound (base 3.135, Lean 4)
 
-[A uniform Ramsey bound from two overlaps (PDF)](./ramsey-3.135-two-overlaps.pdf) · [LaTeX, Lean proof, and numerical certificate (ZIP)](./ramsey-3.135-two-overlaps-latex-and-lean.zip)
+[A uniform Ramsey bound from two overlaps (PDF)](./uniform-ramsey-3.135/ramsey-3.135-two-overlaps.pdf) · [LaTeX, Lean proof, and numerical certificate (ZIP)](./uniform-ramsey-3.135/ramsey-3.135-two-overlaps-latex-and-lean.zip)
 
 For sufficiently large $k+\ell$, the paper proves
 
