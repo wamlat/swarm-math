@@ -1,0 +1,4 @@
+RamseyLean/.lake/
+RamseyLean/Checks/*.olean*
+RamseyLean/Checks/*.ilean
+**/__pycache__/

@@ -1,6 +1,15 @@
 # Swarm Math
 
-## Diagonal Ramsey bound (base 2.9947, research draft)
+## Diagonal Ramsey bound (base 2.9921, Lean 4)
+
+For all sufficiently large $k$, the diagonal Ramsey number satisfies $R(k,k)<2.9921^k$.
+The Lean proof covers the full argument from finite graphs to the numerical inequalities.
+
+[Proof and verification instructions](./diagonal-ramsey-2.9921/) · [Final theorem](./diagonal-ramsey-2.9921/RamseyLean/Subthree/RamseyBound.lean) · [Lean output](./diagonal-ramsey-2.9921/RamseyLean/Checks/result.txt) · [Paper (PDF)](./diagonal-ramsey-2.9921/ramsey-proof.pdf)
+
+The paper predates the completed formalization. Its first-page status note describes the earlier draft.
+
+## Earlier diagonal Ramsey bound (base 2.9947, research draft)
 
 [A proposed diagonal Ramsey bound below three (PDF)](./diagonal-ramsey-2.9947/ramsey-proof.pdf) · [LaTeX, verification code, tables, and logs (ZIP)](./diagonal-ramsey-2.9947/ramsey-verification.zip)
 

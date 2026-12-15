@@ -1,0 +1,17 @@
+name = "overlaps"
+version = "0.1.0"
+defaultTargets = ["Overlaps", "Reduction", "Subthree"]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.35.0"
+
+[[lean_lib]]
+name = "Overlaps"
+
+[[lean_lib]]
+name = "Reduction"
+
+[[lean_lib]]
+name = "Subthree"

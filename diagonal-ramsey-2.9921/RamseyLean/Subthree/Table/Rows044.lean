@@ -1,0 +1,68 @@
+import Subthree.Checks
+
+/-! Rational witnesses for the degree partition. -/
+namespace Subthree.Grid.Table
+set_option maxRecDepth 16000
+set_option maxHeartbeats 16000000
+
+def block44 : Block := ⟨44, ⟨841747312748, ⟨574362124499, 0⟩, ⟨841747312746, 1, ⟨276105101458, 1028650642788, 1103098949654, 0⟩⟩⟩, .low 1843562238047⟩
+theorem ok44 : block44.ok = true := by decide +kernel
+
+def block45 : Block := ⟨45, ⟨838666076762, ⟨567977751272, 0⟩, ⟨838666076760, 1, ⟨280965797407, 1014705679166, 1080386273941, 0⟩⟩⟩, .low 1824279005507⟩
+theorem ok45 : block45.ok = true := by decide +kernel
+
+def block46 : Block := ⟨46, ⟨835607792982, ⟨554097151886, 0⟩, ⟨835607792980, 1, ⟨284343055365, 1005338567471, 1044656391440, 0⟩⟩⟩, .low 1805500201051⟩
+theorem ok46 : block46.ok = true := by decide +kernel
+
+def block47 : Block := ⟨47, ⟨832574890571, ⟨560367873205, 0⟩, ⟨832574890569, 1, ⟨291478925502, 985692004773, 1045843977539, 0⟩⟩⟩, .low 1787219136587⟩
+theorem ok47 : block47.ok = true := by decide +kernel
+
+def block48 : Block := ⟨48, ⟨829530122185, ⟨566969521520, 0⟩, ⟨829530122183, 1, ⟨298757275350, 966098199190, 1047652729877, 0⟩⟩⟩, .low 1769196668574⟩
+theorem ok48 : block48.ok = true := by decide +kernel
+
+def block49 : Block := ⟨49, ⟨826825084715, ⟨526568967839, 0⟩, ⟨826825084713, 1, ⟨298394767140, 967053902653, 959335151828, 0⟩⟩⟩, .low 1753453125261⟩
+theorem ok49 : block49.ok = true := by decide +kernel
+
+def block50 : Block := ⟨50, ⟨823693219046, ⟨496365541311, 0⟩, ⟨823693219044, 1, ⟨298516505569, 966732955886, 896128081632, 0⟩⟩⟩, .low 1735529728732⟩
+theorem ok50 : block50.ok = true := by decide +kernel
+
+def block51 : Block := ⟨51, ⟨820631482489, ⟨487717280830, 0⟩, ⟨820631482487, 1, ⟨302456099932, 956440892329, 873244493207, 0⟩⟩⟩, .low 1718312833433⟩
+theorem ok51 : block51.ok = true := by decide +kernel
+
+def block52 : Block := ⟨52, ⟨817605948438, ⟨484836460940, 0⟩, ⟨817605948436, 1, ⟨307552487814, 943466857282, 860635449449, 0⟩⟩⟩, .low 1701585814925⟩
+theorem ok52 : block52.ok = true := by decide +kernel
+
+def block53 : Block := ⟨53, ⟨814623148324, ⟨494231510232, 0⟩, ⟨814623148322, 1, ⟨315327193463, 924255052681, 868868770411, 0⟩⟩⟩, .low 1685364490763⟩
+theorem ok53 : block53.ok = true := by decide +kernel
+
+def block54 : Block := ⟨54, ⟨811600687372, ⟨490498834074, 0⟩, ⟨811600687370, 1, ⟨320259811362, 912245547393, 855189039936, 0⟩⟩⟩, .low 1669191566318⟩
+theorem ok54 : block54.ok = true := by decide +kernel
+
+def block55 : Block := ⟨55, ⟨808595198191, ⟨473923137219, 0⟩, ⟨808595198189, 1, ⟨322178841257, 907659391203, 820717645077, 0⟩⟩⟩, .low 1653364713457⟩
+theorem ok55 : block55.ok = true := by decide +kernel
+
+def block56 : Block := ⟨56, ⟨805649596123, ⟨481001519952, 0⟩, ⟨805649596121, 1, ⟨329474109744, 890704522980, 825404207061, 0⟩⟩⟩, .low 1638092544595⟩
+theorem ok56 : block56.ok = true := by decide +kernel
+
+def block57 : Block := ⟨57, ⟨803031578713, ⟨447310674130, 0⟩, ⟨803031578711, 1, ⟨329109805679, 891524947582, 756787547363, 0⟩⟩⟩, .low 1624711862129⟩
+theorem ok57 : block57.ok = true := by decide +kernel
+
+def block58 : Block := ⟨58, ⟨800012485751, ⟨425079034227, 0⟩, ⟨800012485749, 1, ⟨329226099778, 891263049489, 715156545070, 0⟩⟩⟩, .low 1609500344138⟩
+theorem ok58 : block58.ok = true := by decide +kernel
+
+def block59 : Block := ⟨59, ⟨797062160982, ⟨416560928159, 0⟩, ⟨797062160980, 1, ⟨333013559072, 882733567990, 694362624945, 0⟩⟩⟩, .low 1594855559567⟩
+theorem ok59 : block59.ok = true := by decide +kernel
+
+def block60 : Block := ⟨60, ⟨794135690839, ⟨414986697355, 0⟩, ⟨794135690837, 1, ⟨338044031207, 871615552261, 686445919939, 0⟩⟩⟩, .low 1580538021620⟩
+theorem ok60 : block60.ok = true := by decide +kernel
+
+def block61 : Block := ⟨61, ⟨791252342135, ⟨420149185992, 0⟩, ⟨791252342133, 1, ⟨344790871394, 857128638238, 689108196116, 0⟩⟩⟩, .low 1566629136123⟩
+theorem ok61 : block61.ok = true := by decide +kernel
+
+def block62 : Block := ⟨62, ⟨788335325929, ⟨400128074963, 0⟩, ⟨788335325927, 1, ⟨344906891028, 856884907069, 653154473333, 0⟩⟩⟩, .low 1552751983640⟩
+theorem ok62 : block62.ok = true := by decide +kernel
+
+def block63 : Block := ⟨63, ⟨785534316930, ⟨427661682178, 0⟩, ⟨785534316928, 1, ⟨357642763052, 830598058803, 690009949505, 0⟩⟩⟩, .low 1539605540101⟩
+theorem ok63 : block63.ok = true := by decide +kernel
+
+end Subthree.Grid.Table

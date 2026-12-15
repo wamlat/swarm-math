@@ -1,0 +1,12 @@
+Subthree.ramsey_2992050361433 : ∃ N, ∀ (k : ℕ), N ≤ k → ↑(Overlaps.ramseyNumber k k) < 2.992050361433 ^ k
+Subthree.PriceLimit.law_of_sum {s : Subthree.Setting} {a c d : ℝ} (hd : 0 < d) (hd' : d < 1)
+  (h : 1 ≤ Subthree.PriceLimit.red s a d + Subthree.PriceLimit.blue s c d) :
+  ∃ ρ,
+    MeasureTheory.IsProbabilityMeasure ρ ∧
+      (Subthree.PriceLimit.neutral s a c d).AllPrices ρ 0 Subthree.PriceLimit.noPoints
+Subthree.PriceLimit.Cover.base_floor {F : ℕ → ℝ} (hc : Subthree.PriceLimit.Cover F) : 2.256 < Real.exp (2 * F 200)
+'Subthree.ramsey_2992050361433' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subthree.PriceLimit.law_of_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subthree.PriceLimit.Cover.base_floor' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+replaying RamseyFurther

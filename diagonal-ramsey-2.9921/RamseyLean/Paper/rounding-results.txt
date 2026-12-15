@@ -1,0 +1,6 @@
+Rounded table verified against price inputs. 324 single rows and 903 pairs of joint endpoints.
+minimum rounded scalar [1.69922617655835395490426494406908299588455e-6 +/- 1.70e-48]
+minimum rounded single red [1.99126425068768340595192883107487383779518e-8 +/- 1.29e-50]
+minimum rounded single blue [1.99965386962102232611281287610569367409245e-8 +/- 1.30e-50]
+minimum rounded joint red [2.00000003902811044325856748045911053183606e-8 +/- 2.07e-50]
+minimum rounded joint blue [2.00000001938571616607073244289111424383295e-8 +/- 9.17e-51]

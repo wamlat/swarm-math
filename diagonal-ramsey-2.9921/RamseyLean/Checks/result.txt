@@ -1,0 +1,25 @@
+def Overlaps.Forces : ℕ → ℕ → ℕ → Prop :=
+fun k l n => ∀ (G : SimpleGraph (Fin n)), (∃ X, G.IsNClique k X) ∨ ∃ X, G.IsNIndepSet l X
+def Overlaps.ramseyNumber : ℕ → ℕ → ℕ :=
+fun k l => Nat.find ⋯
+def Subthree.Conclusion : Prop :=
+limsup (fun n => ↑(ramseyNumber n n) ^ (1 / ↑n)) atTop ≤ Real.exp (2 * 0.547979446) ∧
+  Real.exp (2 * 0.547979446) < 2.9921 ∧
+    ∃ N,
+      ∀ (n : ℕ),
+        N ≤ n →
+          ∃ r,
+            IsLeast {m | ∀ (G : SimpleGraph (Fin m)), (∃ X, G.IsNClique n X) ∨ ∃ X, G.IsNIndepSet n X} r ∧
+              ↑r < 2.9921 ^ n ∧ r < 3 ^ n
+theorem Subthree.ramsey_conclusion : Subthree.Conclusion :=
+Subthree.of_deletion_tests fun {s} P hp R E F Z hs => Subthree.Run.ThreePieces.deletion_tests hs
+theorem Subthree.ramsey_29921 : ∃ N, ∀ (k : ℕ), N ≤ k → ↑(ramseyNumber k k) < 2.9921 ^ k :=
+Subthree.Conclusion.bound Subthree.ramsey_conclusion
+theorem Subthree.ramsey_29921_nat : ∃ N, ∀ (k : ℕ), N ≤ k → ramseyNumber k k * 10000 ^ k < 29921 ^ k :=
+Exists.casesOn Subthree.ramsey_29921 fun N hN =>
+  Exists.intro N fun k hk => (Subthree.scaled_iff k (ramseyNumber k k)).mp (hN k hk)
+Subthree.ramsey_root_limsup : limsup (fun k => ↑(ramseyNumber k k) ^ (1 / ↑k)) atTop ≤ Real.exp (2 * 0.547979446)
+'Subthree.ramsey_conclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subthree.ramsey_29921' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subthree.ramsey_29921_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Subthree.ramsey_root_limsup' depends on axioms: [propext, Classical.choice, Quot.sound]

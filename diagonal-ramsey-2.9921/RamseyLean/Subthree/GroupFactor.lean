@@ -1,0 +1,40 @@
+import Subthree.GroupAuxiliaryProduct
+
+/-! Only the selected counts and their admissible tuple count have to be read on the final sample. -/
+noncomputable section
+namespace Subthree.Frob.Lists
+open Overlaps Real Filter Finset Observe Ultra Weighted Labels
+open scoped Topology Classical
+variable {W L : ℕ → Type} [∀ i, Fintype (W i)] [∀ i, Fintype (L i)]
+  {n : ℕ → ℕ} {d : ℕ} {R : Lists W L n}
+open Cells MeasureTheory
+variable {S : Lists W L n}
+variable [∀ i, DecidableEq (L i)]
+  {P : ∀ i, L i → Finset (L i) → Prop} {r i : ℕ} {w : Loeb.Pair W i}
+variable {B : Fin d → ∀ i, L i → Finset (L i) → Prop}
+open Loeb Tensor.Rooted
+variable [∀ i, Nonempty (W i)]
+  {p : ℕ → Level W} {Ω : Type} [MeasurableSpace Ω] [StandardBorelSpace Ω] [Nonempty Ω]
+  {Y : Loeb.Point (Loeb.Pair W) → Ω} {a b : Ω → ℝ} {F : ℕ → Ω → ℝ}
+variable [∀ i, DecidableEq (W i)] {D : Fin d → Ω → ℝ} {H : ℕ → Fin d → Ω → ℝ}
+
+theorem local_factor (hu : R.Binary) (hv : S.Binary) (h : S.μ = R.μ)
+    (hn : Tendsto n U atTop) (hm : Monotone p) (hy : AEMeasurable Y (pairLaw R.μ))
+    (hr : ∀ j, TestReady R S (B j) p)
+    (ha : Observed R.μ Y (R.localSelections S B) a)
+    (hd : ∀ j, Observed R.μ Y (R.localCount S (B j)) (D j)) :
+    ∀ᵐ z ∂typesLaw R.μ p, Integrable a (kernel R.μ p Y z) ∧
+      (∀ j, Integrable (D j) (kernel R.μ p Y z)) ∧
+      (∫ ω, a ω ∂kernel R.μ p Y z) = ∏ j, ∫ ω, D j ω ∂kernel R.μ p Y z := by
+  let Z := R.withStages S B Y
+  have hz := withStages_meas h hy B
+  have hi := local_selection_square hu hv h B
+  have ha' := ha.unique (ha.lift Z measurable_fst (fun _ => rfl)) hi p hy hz
+  have hi' (j) := (hd j).integrable (local_square hu hv h (B j)) p hy
+  have hd' (j) := (hd j).unique ((hd j).lift Z measurable_fst (fun _ => rfl))
+    (local_square hu hv h (B j)) p hy hz
+  filter_upwards [extended_product hu hv h hn hm hy hr ha hd,ha',ae_all_iff.mpr hd',
+    ha.integrable hi p hy,ae_all_iff.mpr hi'] with z he hz hc hi hj
+  exact ⟨hi,hj,hz.trans (he.trans (prod_congr rfl fun j _ => (hc j).symm))⟩
+
+end Subthree.Frob.Lists
